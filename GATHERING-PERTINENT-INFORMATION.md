@@ -47,6 +47,28 @@ The AxiDraw V3 is a simple, modern, and precise pen plotter, capable of writing 
 It’s a plotclock drawing robot which plots time. It makes use of a marker and it has the ability to erase accordingly when the time changes. It makes use of an arduino controller and few basic components. It’s portable and easy to use too.
 
 
+![plot3](https://user-images.githubusercontent.com/42499626/45897845-dac85780-bdf5-11e8-9f57-c35c45fd9821.PNG)
+
+                      Fig 3. Plotclock [3]
+
+
+### 2) Existing solutions to the Problem: 
+
+Different methodologies can be followed to create required designs/patterns on cylindrical objects. The right approach may differ according to the need of the user. Some methods include:
+
+ 
+a) YouTube: https://youtu.be/410VteH7JpM
+           
+           https://www.jjrobots.com/sphere-o-bot-jjrobots-version/
+
+ 
+
+
+
+
+            
+
+The EggBot is a simple 2 axis drawing machine. It is a compact, easy to use, open-source art robot that can draw on cylindrical or egg-shaped objects. It is adjustable and is designed to draw on all kinds of things that are normally impossible to print on. The pen lift mechanism is a quiet and reliable servo (SG90) motor. It is easy to assemble in an hour or so, and only requires a couple of basic tools like miniature Phillips-head and flathead screwdrivers. The EggBot is not just a cool gadget; it’s also a great introduction to CNC (computer numerical control) and do-it-yourself robotics.
 
 
 
