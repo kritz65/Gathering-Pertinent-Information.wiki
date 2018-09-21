@@ -6,5 +6,7 @@ Design an attractive machine which creates patterns on a cylindrical object such
 
 ![image](https://user-images.githubusercontent.com/42499626/45890033-916d0d80-bddf-11e8-8053-33948196631b.png)
 
+![](![2 4](https://user-images.githubusercontent.com/42499626/45890142-d6913f80-bddf-11e8-90d9-f0c8784a5ec8.PNG))
+
 
 
