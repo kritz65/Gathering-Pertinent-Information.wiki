@@ -3,3 +3,5 @@
 Design an attractive machine which creates patterns on a cylindrical object such as flower vase, glass/ bottle. The material should be safe to use, compatible and user friendly. The total cost of the machine should not exceed Rs.3000 and weight of it should not exceed 1kg.The machine should create the design within 10 minutes and should allow the user to select the required colour. It should also indicate the end of process. The components of the machine should be in a condition to re-use.
 
 ![](![use case](https://user-images.githubusercontent.com/42499626/45889489-3555b980-bdde-11e8-89c3-c45d00401018.PNG))
+
+
