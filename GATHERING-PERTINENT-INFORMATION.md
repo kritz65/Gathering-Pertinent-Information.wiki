@@ -224,6 +224,12 @@ This laser machine creates designs using high temperature on stainless steel. Us
 
 a) Lathe machine:   Used in our workshop which is used in shaping and making patterns on cylindrical objects. Similar methodology is used for machine making which creates designs on cylindrical objects.
 
+![lathe15](https://user-images.githubusercontent.com/42499626/45901560-f1c07700-be00-11e8-9cda-d97341a6dcce.PNG)
+
+               Fig 15. Lathe machine [15]
+
+b) Drawing machine: The mechanism of drawing on a plane surface can be used for 
+creating designs on any other shape or size.    
 
 
 
