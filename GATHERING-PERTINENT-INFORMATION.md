@@ -84,6 +84,13 @@ This is a semi-automatic cylindrical screen printing machine with automatic regi
 
            
             Fig 5. Screen printing machine [5]
+
+c) YouTube: https://youtu.be/2IkKugEicjM
+
+The machine uses the laser as an engraving tool and Co2 as a laser source, to produce a permanent, highly detailed mark without actually touching the material. As compared to the traditional methods, laser engraving is a fast process enabling the user to engrave even the most complex designs with so much ease.  The technique does not involve the use of inks which contact the surface and wear out, giving it an advantage over alternative engraving or marking technologies where inks have to be replaced regularly.
+
+
+
  
 
 
