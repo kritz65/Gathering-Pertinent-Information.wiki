@@ -1,8 +1,8 @@
-Designers- Krithika.c, Titas Dewan, Priyanka G, Tejas Shettar
+### Designers- Krithika.c, Titas Dewan, Priyanka G, Tejas Shettar
 
-clients- ABC group
+### clients- ABC group
 
-Users- Teenagers
+### Users- Teenagers
 
 |    Questions such as                             |     This question help the designer to    |
 |-----------------------------------------|----------------------------------------|
