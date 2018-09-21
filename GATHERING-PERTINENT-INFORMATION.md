@@ -165,6 +165,13 @@ SWITCHES: An electrical device which is used to break the circuit, interrupting 
 
 DC MOTOR: Small DC motors are used in tools, toys, and appliances. DC motors are electric motors that are powered by direct current (DC), such as from a battery or DC power supply and it converts electrical to mechanical energy. It’s the essential component for running machines. Speed/torque characteristics of D.C. motors are much more superior to that of A.C. motors.
 
+![dcmt12](https://user-images.githubusercontent.com/42499626/45899797-7d370980-bdfb-11e8-93df-f1bc01140cdc.PNG)
+
+              Fig 12. DC motor [12]
+
+|  Sl.no
+
+
 
 
 
