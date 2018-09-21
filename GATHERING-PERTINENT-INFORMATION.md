@@ -137,6 +137,10 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/BallBearing.gif/220px-
 
                    Fig 7. Bearing [7]
 
+GEAR DEVICE: Geared devices can change the speed, torque, and direction of a power source. It’s an essential component of an automated or manual machine. The teeth on the two meshing gears all have the same shape. Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
+https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif
+
+
  
 
 
