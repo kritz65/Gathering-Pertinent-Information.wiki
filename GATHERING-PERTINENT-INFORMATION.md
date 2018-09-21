@@ -54,19 +54,3 @@ It’s a plotclock drawing robot which plots time. It makes use of a marker and 
 
 
 
-
-
-
-
-
-
-
-                      
-                                                              
-                                                               Fig 3. Plotclock [3]
-
-
-
-
-
-
