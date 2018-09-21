@@ -153,6 +153,12 @@ SHEET METAL: Sheet metal is metal formed by an industrial process into thin, fla
 
 ARDUINO: The Arduino UNO is a widely used open-source microcontroller. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards and other circuits. It’s an essential component of automated machines aiming to provide a low-cost and easy way to create devices that interact with their environment using sensors and actuators.
 
+![ardo10](https://user-images.githubusercontent.com/42499626/45899559-ca66ab80-bdfa-11e8-91a6-17b8e04287c4.PNG)
+
+                 Fig 10. Arduino [10]
+
+SWITCHES: An electrical device which is used to break the circuit, interrupting the current and to supply the current from one conductor to another conductor. It regulates the machine with on-off mechanism. The mechanism of a switch removes or restores the conducting path in a circuit when it is operated. A switch will have one or more sets of contacts, which may operate simultaneously, sequentially, or alternately.
+
 
  
 
