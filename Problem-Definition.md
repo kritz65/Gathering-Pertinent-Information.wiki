@@ -48,7 +48,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |   4. User will choose the colour. | Various colour pens  |
 |   5. Should be handy everywhere.   |   Non-breakable material/ parts  |
 
-1.1 Identify client’s objectives
+## 1.1 Identify client’s objectives
 
 
 Step 1: Prepare a list of design objectives
@@ -61,7 +61,7 @@ Step 1: Prepare a list of design objectives
 |    03| 	It should have an aesthetic look.   |
 |   04  |	It must be affordable and have low maintenance.  |
 
-1.2 Prioritize the identified design objectives
+## 1.2 Prioritize the identified design objectives
 
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
@@ -89,11 +89,11 @@ Priority among various objectives is set through a technique called Pair-wise Co
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem 
 definition is formulated as follows 
 
-Problem definition version1.1:  
-  
-                                                                                                                                                                                                                         Design a machine which creates pattern/designs on a cylindrical object which is user friendly and affordable.  
+Problem definition version1.1: 
 
- ### 1.3 Identify constraints
+ Design a machine which creates pattern/designs on a cylindrical object which is user friendly and affordable. 
+  
+                                                                                                                              ## ## 1.3 Identify constraints
 
 1. Machine should not exceed 1kg.
 
@@ -111,5 +111,9 @@ Design a machine which draws patterns/designs on a cylindrical object that is us
 2. It should indicate end of the process with a beep sound or display message
 
 Problem definition version1.3: 
-                                                                                                                                       Design an attractive machine which draws patterns/designs on a cylindrical glass that is user friendly, portable and it should draw patterns selected by the user using two colours in given time. Cost of the machine should not exceed Rs.3000 and weight should be within 1kg. It should also indicate the end of the process. The components must be in a condition to reuse.
+
+Design an attractive machine which draws patterns/designs on a cylindrical glass that is user friendly, portable and it should draw patterns selected by the user using two colours in given time. Cost of the machine should not exceed Rs.3000 and weight should be within 1kg. It should also indicate the end of the process. The components must be in a condition to reuse.
+
+
+                                                                                                                               
 
