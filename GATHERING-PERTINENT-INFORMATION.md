@@ -159,6 +159,10 @@ ARDUINO: The Arduino UNO is a widely used open-source microcontroller. The board
 
 SWITCHES: An electrical device which is used to break the circuit, interrupting the current and to supply the current from one conductor to another conductor. It regulates the machine with on-off mechanism. The mechanism of a switch removes or restores the conducting path in a circuit when it is operated. A switch will have one or more sets of contacts, which may operate simultaneously, sequentially, or alternately.
 
+![swtch11](https://user-images.githubusercontent.com/42499626/45899663-1c0f3600-bdfb-11e8-9042-9902b50f7f0d.PNG)
+
+                 Fig 11. Switches [11]
+
 
  
 
