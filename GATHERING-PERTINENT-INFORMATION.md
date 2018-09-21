@@ -144,6 +144,8 @@ https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif
 
                   Fig 8. Gear device [8]
 
+SHEET METAL: Sheet metal is metal formed by an industrial process into thin, flat pieces. Sheet metal is one of the fundamental forms used in metal working and it can be cut and bent into a variety of shapes. There are many different metals that can be made into sheet metal, such as aluminium, brass, copper, steel, tin, nickel and titanium
+
 
 
  
