@@ -4,4 +4,7 @@ Design an attractive machine which creates patterns on a cylindrical object such
 
 ![](![use case](https://user-images.githubusercontent.com/42499626/45889489-3555b980-bdde-11e8-89c3-c45d00401018.PNG))
 
+![image](https://user-images.githubusercontent.com/42499626/45890033-916d0d80-bddf-11e8-8053-33948196631b.png)
+
+
 
