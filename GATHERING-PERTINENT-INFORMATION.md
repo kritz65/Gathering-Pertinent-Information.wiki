@@ -140,6 +140,11 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/BallBearing.gif/220px-
 GEAR DEVICE: Geared devices can change the speed, torque, and direction of a power source. It’s an essential component of an automated or manual machine. The teeth on the two meshing gears all have the same shape. Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
 https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif
 
+![gear8](https://user-images.githubusercontent.com/42499626/45899344-2bda4a80-bdfa-11e8-8dc7-369d23291ecd.PNG)
+
+                  Fig 8. Gear device [8]
+
+
 
  
 
