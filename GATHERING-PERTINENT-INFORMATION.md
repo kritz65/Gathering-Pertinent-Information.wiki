@@ -169,7 +169,64 @@ DC MOTOR: Small DC motors are used in tools, toys, and appliances. DC motors are
 
               Fig 12. DC motor [12]
 
-|  Sl.no
+        
+            Table 1. Information collected by various sources for mechanical components
+
+| Sl.no |  Components  |   Mechanism  |   Links   |
+|---------|---------------|------------|-----------|
+|1  |Washers, spacers|	Prevents fastening or loosening due to vibrations. Used to spread the load of a screwed fastening.| https://youtu.be/I59iO1XPTVw |
+|2|Gear device| Transmit rotary motion from one shaft to another.| https://youtu.be/DukvsPRvagM |
+|3| Ball bearing , Grease bearing |Convert sliding to rolling friction for flexible movements|https://youtu.be/RihQOUNsN9c http://pioneerbearing.homestead.com/files/spinningbearing.gif|
+|4|Nuts, bolts |Fasten multiple parts together. The two partners are kept together by a combination of their threads' friction.|https://hips.hearstapps.com/pop.h-cdn.co/assets/17/20/1494860253-bolt-top.gif|
+|5|	Screws|	Converts rotational motion to linear motion. In other words it converts torque (rotational force) in to a linear force|	http://i.imgur.com/Q6VlxSY.gif|
+
+             
+
+Links - https://dir.indiamart.com/industry/mechanical-components.html
+          http://www.directindustry.com/cat/standard-mechanical-components-B.html
+
+
+              Table 2. Information collected by various sources for electronic components
+
+|Sl.no| Components |  Mechanism  | Links|
+|------|------------|------------|--------|
+|1.|	Diode/LED|Emits light at a particular frequency by allowing current to flow in 1 direction.|	http://hdamodelworx.com/assets/images/5mm_Flicker_Green.gif https://youtu.be/0T5ZkOEkrL8|
+|2.|	DC motor|	Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force.|	https://upload.wikimedia.org/wikipedia/commons/8/89/Electric_motor.gif https://www.youtube.com/watch?v=LAtPHANEfQo|
+|3.|Actuators|Converts energy into torque which then moves or controls a mechanism or a system into which it has been incorporated.|http://www.linengineering.com/wp-content/uploads/2016/07/CC2_Captive_Leadscrew-animated-1.gif https://youtu.be/B4fV818fYJc|
+|4.|Battery|Converts chemical energy into electrical energy through electrochemical discharge reactions.| https://youtu.be/9OVtk6G2TnQ|
+|5.|Microcontroller|Assembles all the features that are found in the microprocessor|https://hackadaycom.files.wordpress.com/2016/12/moreanimatedgifs.gif https://youtu.be/jKT4H0bstH8|
+
+Links- http://www.efxkits.com/blog/major-electrical-electronic-components/
+
+### 6) Direct solution with brief description: 
+
+a) CNC programming (Computer Numerical Control Programming) is utilized by manufacturers to create program instructions for computers to control a machine tool. CNC is highly involved in the manufacturing process and improves automation as well as flex
+
+
+           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
