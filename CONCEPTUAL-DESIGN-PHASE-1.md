@@ -14,3 +14,12 @@
 ![p](https://user-images.githubusercontent.com/42499626/45894626-8ec4e500-bdec-11e8-9f5d-0758418d0297.PNG)
 
 ![img_20180921_174214](https://user-images.githubusercontent.com/42499626/45895174-17905080-bdee-11e8-97f1-83bc76bdc264.jpg)
+
+## Concept 2
+
+
+![img_20180921_174341](https://user-images.githubusercontent.com/42499626/45895360-9dac9700-bdee-11e8-8b11-b6c016ae2d63.jpg)
+
+## Concept 3
+
+
