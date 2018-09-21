@@ -243,6 +243,12 @@ creating designs on any other shape or size.
 
 d) Engraving machine: Printing can be done directly on packaging items such as wooden boxes, steel and other cylindrical objects.
 
+![enggr18](https://user-images.githubusercontent.com/42499626/45902137-2d5c4080-be03-11e8-8fc5-f36a3e05602f.PNG)
+
+            Fig 18. Engraving machine [18]
+
+e) Flower vase design: The patterns and the designs will help us to get an idea about what kind of design can be done. From the local market we can easily get a flower vase.
+
 
 
 
