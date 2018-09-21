@@ -73,12 +73,17 @@ The EggBot is a simple 2 axis drawing machine. It is a compact, easy to use, ope
 
 ![egg4](https://user-images.githubusercontent.com/42499626/45898298-4232d700-bdf7-11e8-8f8e-28d702946ae0.PNG)
 
-            Fig 4. EggBot [4]
+              Fig 4. EggBot [4]
 
  
 b) YouTube: https://youtu.be/Ozy9LWwyMiw
 
 This is a semi-automatic cylindrical screen printing machine with automatic registration. It can do high precision multicolor overprint for soft tube screen printing, cups screen printing, bottles screen printing etc. It’s simple, easy to operate and versatile. It focuses on perfect design printing which is mainly used in large scale industries.
+
+![screen5](https://user-images.githubusercontent.com/42499626/45898487-bb322e80-bdf7-11e8-9fd9-00d6cf7eb66a.PNG)
+
+           
+            Fig 5. Screen printing machine [5]
  
 
 
