@@ -229,7 +229,13 @@ a) Lathe machine:   Used in our workshop which is used in shaping and making pat
                Fig 15. Lathe machine [15]
 
 b) Drawing machine: The mechanism of drawing on a plane surface can be used for 
-creating designs on any other shape or size.    
+creating designs on any other shape or size. 
+
+![draw16](https://user-images.githubusercontent.com/42499626/45901637-3c41f380-be01-11e8-9716-a914496d7fb6.PNG)
+
+               Fig 16. Drawing machine [16]
+
+ c) Professional CNC router machine: CNC routers are the CNC machines of choice for woodworkers and they make an amazing addition of designs to a woodworking material.  
 
 
 
