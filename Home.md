@@ -41,7 +41,7 @@ The AxiDraw V3 is a simple, modern, and precise pen plotter, capable of writing 
 
 
 It’s a plotclock drawing robot which plots time. It makes use of a marker and it has the ability to erase accordingly when the time changes. It makes use of an arduino controller and few basic components. It’s portable and easy to use too.
-![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/2B/40/a3cec074-    6717-4af3-b9db-2145b026c46b.png)
+
 
 
 
@@ -60,6 +60,8 @@ It’s a plotclock drawing robot which plots time. It makes use of a marker and 
                       
                                                               
                                                                Fig 3. Plotclock [3]
+
+
 
 
 
