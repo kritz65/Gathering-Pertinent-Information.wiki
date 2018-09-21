@@ -210,6 +210,22 @@ b) All the CNC machines are designed with the help of finite elements program. T
 Need to identify the axes and their related range and precision. Then identify bearings and actuation. It should have high stiffness per axis depending on the precision of the movement required. Add the right controller with higher resolution than the mechanical resolution.    
 
 
+![cnc14](https://user-images.githubusercontent.com/42499626/45901387-5b8c5100-be00-11e8-936d-11f997d1ebdb.PNG)
+
+            Fig 14. CNC design [14]
+
+ c)   YouTube:  https://youtu.be/Cyxx3uo8FtA
+
+Laser designing machine:
+This laser machine creates designs using high temperature on stainless steel. Used in large scale industries. It’s used for precise cutting. The laser beam melts the material making the process easier. 
+
+
+### 7. Observations around us pertaining to our projects
+
+a) Lathe machine:   Used in our workshop which is used in shaping and making patterns on cylindrical objects. Similar methodology is used for machine making which creates designs on cylindrical objects.
+
+
+
 
 
 
