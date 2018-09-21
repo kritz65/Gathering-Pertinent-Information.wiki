@@ -10,5 +10,5 @@ Design an attractive machine which creates patterns on a cylindrical object such
 
 ![](![capture](https://user-images.githubusercontent.com/42499626/45892692-7b168000-bde6-11e8-8a3a-eefa551f7812.PNG))
 
-
+![](![morph](https://user-images.githubusercontent.com/42499626/45892801-d21c5500-bde6-11e8-9cce-458d36f075db.PNG))
 
