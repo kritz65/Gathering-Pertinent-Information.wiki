@@ -73,7 +73,7 @@ The EggBot is a simple 2 axis drawing machine. It is a compact, easy to use, ope
 
 ![egg4](https://user-images.githubusercontent.com/42499626/45898298-4232d700-bdf7-11e8-8f8e-28d702946ae0.PNG)
 
-              Fig 4. EggBot [4]
+                  Fig 4. EggBot [4]
 
  
 b) YouTube: https://youtu.be/Ozy9LWwyMiw
@@ -83,14 +83,16 @@ This is a semi-automatic cylindrical screen printing machine with automatic regi
 ![screen5](https://user-images.githubusercontent.com/42499626/45898487-bb322e80-bdf7-11e8-9fd9-00d6cf7eb66a.PNG)
 
            
-            Fig 5. Screen printing machine [5]
+                Fig 5. Screen printing machine [5]
 
 c) YouTube: https://youtu.be/2IkKugEicjM
 
 The machine uses the laser as an engraving tool and Co2 as a laser source, to produce a permanent, highly detailed mark without actually touching the material. As compared to the traditional methods, laser engraving is a fast process enabling the user to engrave even the most complex designs with so much ease.  The technique does not involve the use of inks which contact the surface and wear out, giving it an advantage over alternative engraving or marking technologies where inks have to be replaced regularly.
 
+![lasr6](https://user-images.githubusercontent.com/42499626/45898885-f2eda600-bdf8-11e8-81fb-4f4ac5f3b007.PNG)
 
 
+                      Fig 6. Laser engraving [6] 
  
 
 
