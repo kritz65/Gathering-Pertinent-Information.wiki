@@ -27,5 +27,5 @@
 
 ## Concept 4
 
-
+![img-20180921-wa0059](https://user-images.githubusercontent.com/42499626/45895775-b7021300-bdef-11e8-87c0-541c41579b61.jpg)
 
