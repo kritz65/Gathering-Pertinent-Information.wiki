@@ -146,6 +146,12 @@ https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif
 
 SHEET METAL: Sheet metal is metal formed by an industrial process into thin, flat pieces. Sheet metal is one of the fundamental forms used in metal working and it can be cut and bent into a variety of shapes. There are many different metals that can be made into sheet metal, such as aluminium, brass, copper, steel, tin, nickel and titanium
 
+![shet9](https://user-images.githubusercontent.com/42499626/45899463-85db1000-bdfa-11e8-9393-37fc62a3d965.PNG)
+
+
+               Fig 9. Sheet metal [9]
+
+ARDUINO: The Arduino UNO is a widely used open-source microcontroller. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards and other circuits. It’s an essential component of automated machines aiming to provide a low-cost and easy way to create devices that interact with their environment using sensors and actuators.
 
 
  
