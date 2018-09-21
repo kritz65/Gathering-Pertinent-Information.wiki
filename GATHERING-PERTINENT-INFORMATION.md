@@ -202,6 +202,14 @@ Links- http://www.efxkits.com/blog/major-electrical-electronic-components/
 
 a) CNC programming (Computer Numerical Control Programming) is utilized by manufacturers to create program instructions for computers to control a machine tool. CNC is highly involved in the manufacturing process and improves automation as well as flex
 
+![cnc13](https://user-images.githubusercontent.com/42499626/45901301-11a36b00-be00-11e8-8076-29db55c0b289.PNG)
+
+            Fig 13.  CNC programming machine [13]
+
+b) All the CNC machines are designed with the help of finite elements program. The key to obtain a good design is to make the design under a stiffness criterion.
+Need to identify the axes and their related range and precision. Then identify bearings and actuation. It should have high stiffness per axis depending on the precision of the movement required. Add the right controller with higher resolution than the mechanical resolution.    
+
+
 
            
 
