@@ -27,7 +27,9 @@ This is a pen plotter machine which is used for writing as well as creating patt
 
 The AxiDraw V3 is a simple, modern, and precise pen plotter, capable of writing or drawing on almost any flat surface. It can write with fountain pens, permanent markers, and a variety of other writing implements. Its unique design features a writing head which can bend and it extends beyond the machine, making it possible to draw on objects bigger than the machine itself. It has an explicit ability to write using calligraphy and also create dot painting. This technique is used in writing invitation cards and for greetings. It’s useful for Calligraphers who could use a little wrist relief for certain types of busywork, Pen and ink manufacturers use AxiDraw to test their pens and inks.
 
-![](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiw-LWi3JbdAhUNFHIKHVRoDg0QjRx6BAgBEAU&url=https%3A%2F%2Faxidraw.com%2F&psig=AOvVaw0TKNpPIyw-O3TfWx_6aZNf&ust=1535785108101830)
+
+
+
 
 
 
