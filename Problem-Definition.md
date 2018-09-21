@@ -87,8 +87,29 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem 
-
 definition is formulated as follows 
 
-Problem definition version1.1:                                                                                                                                                                                                                             Design a machine which creates pattern/designs on a cylindrical object which is user friendly and affordable.                                                                                                                                             
+Problem definition version1.1:  
+  
+                                                                                                                                                                                                                         Design a machine which creates pattern/designs on a cylindrical object which is user friendly and affordable.  
+
+ ### 1.3 Identify constraints
+
+1. Machine should not exceed 1kg.
+
+2. Cost of the machine should not exceed Rs.3000. 
+
+3. It should create a design within 10 minutes.
+                                                                                                                                           ## Problem definition version1.2:  
+
+Design a machine which draws patterns/designs on a cylindrical object that is user friendly and affordable. Cost of the machine should not exceed Rs.3000, weight should not exceed 1kg and it should create a design within 10 minutes
+
+### Establish Functions:
+
+1. The machine should create the pattern selected by user.
+
+2. It should indicate end of the process with a beep sound or display message
+
+Problem definition version1.3: 
+                                                                                                                                       Design an attractive machine which draws patterns/designs on a cylindrical glass that is user friendly, portable and it should draw patterns selected by the user using two colours in given time. Cost of the machine should not exceed Rs.3000 and weight should be within 1kg. It should also indicate the end of the process. The components must be in a condition to reuse.
 
