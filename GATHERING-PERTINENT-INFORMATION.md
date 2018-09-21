@@ -19,7 +19,7 @@ This is a pen plotter machine which is used for writing as well as creating patt
 
 
                             
-                                                            Fig 1. Pen plotter machine [1]
+                                      Fig 1. Pen plotter machine [1]
 
 
 •	YouTube: https://youtu.be/5492ZjivAQ0
@@ -29,12 +29,14 @@ The AxiDraw V3 is a simple, modern, and precise pen plotter, capable of writing 
 
 
 
+![axi](https://user-images.githubusercontent.com/42499626/45896739-a69f6780-bdf2-11e8-9bec-f448855d6a9e.PNG)
+
 
 
 
 
                             
-                                                                Fig 2. Axidraw [2]
+                                        Fig 2. Axidraw [2]
 
 
 
