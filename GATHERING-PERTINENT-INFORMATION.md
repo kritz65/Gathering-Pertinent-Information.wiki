@@ -237,6 +237,12 @@ creating designs on any other shape or size.
 
  c) Professional CNC router machine: CNC routers are the CNC machines of choice for woodworkers and they make an amazing addition of designs to a woodworking material.  
 
+![routr17](https://user-images.githubusercontent.com/42499626/45901714-8d51e780-be01-11e8-8660-d17812524d5f.PNG)
+
+              Fig 17. CNC router machine [17]
+
+d) Engraving machine: Printing can be done directly on packaging items such as wooden boxes, steel and other cylindrical objects.
+
 
 
 
