@@ -11,7 +11,7 @@
 
 # Morphological chart
 
-![nmorph](https://user-images.githubusercontent.com/42499626/45913603-2f4df000-be53-11e8-9d62-86071342d073.PNG)
+
 
 ![p](https://user-images.githubusercontent.com/42499626/45894626-8ec4e500-bdec-11e8-9f5d-0758418d0297.PNG)
 
