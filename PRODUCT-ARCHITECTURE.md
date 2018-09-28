@@ -10,7 +10,7 @@
 
  ## COMPONENT HIERARCHY
 
-![hie](https://user-images.githubusercontent.com/42499626/45913268-fc086280-be4c-11e8-8506-ff8ab5e82024.PNG)
+![comp hierchy](https://user-images.githubusercontent.com/42499626/46229740-3fe6f480-c384-11e8-8bb5-fe59bd844d0c.PNG)
 
 ## GEOMETRIC LAYOUT
 ![geometrc layout](https://user-images.githubusercontent.com/42499626/46223814-01483e80-c372-11e8-8e04-cb7543baf01b.jpg)
