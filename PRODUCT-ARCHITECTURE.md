@@ -1,19 +1,20 @@
 
-                     Product Architecture
+ # PRODUCT ARCHITECTURE
 
  The arrangement of functional elements into physical chunks which become the building blocks of the product
 
-# FUNCTIONAL STRUCTURE WITH CLUSTERING
+## FUNCTIONAL STRUCTURE WITH CLUSTERING
 
 ![flwchrt](https://user-images.githubusercontent.com/42499626/45913217-71bffe80-be4c-11e8-867c-447d8a5af2ee.PNG)
 
 
-# COMPONENT HIERARCHY
+ ## COMPONENT HIERARCHY
 
 ![hie](https://user-images.githubusercontent.com/42499626/45913268-fc086280-be4c-11e8-8506-ff8ab5e82024.PNG)
 
-# GEOMETRIC LAYOUT
-![whatsapp image 2018-09-22 at 10 39 25](https://user-images.githubusercontent.com/42499626/45913648-ffebb300-be53-11e8-8f09-196561c98a2f.jpeg)
+## GEOMETRIC LAYOUT
+![geometrc layout](https://user-images.githubusercontent.com/42499626/46223814-01483e80-c372-11e8-8e04-cb7543baf01b.jpg)
+
 
 ##  SUBSYSTEMS
 
@@ -48,6 +49,17 @@ All the major circuit connections, controllers and sensors is present.
 The design to be created is displayed on the LCD screen.
 
 Notifies the end of process with a light indication.  
+
+
+## Interaction between subsystems
+
+1) Material interaction: The pen holder and cylindrical object interact to create the required design.
+
+2) Energy interaction: Energy is transmitted between the subsystems. Mechanical energy is produced.
+
+3) Data interaction: Device accepts the user input data and the process begins. Termination of process is indicated with LED light.
+
+ 
    
    
 
