@@ -5,7 +5,7 @@
 
 ## FUNCTIONAL STRUCTURE WITH CLUSTERING
 
-![flwchrt](https://user-images.githubusercontent.com/42499626/45913217-71bffe80-be4c-11e8-867c-447d8a5af2ee.PNG)
+![fntnl cluster](https://user-images.githubusercontent.com/42499626/46260702-ef4bd480-c506-11e8-812f-cd5772a14da8.PNG)
 
 
  ## COMPONENT HIERARCHY
